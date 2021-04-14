@@ -1,4 +1,4 @@
-## Paper/patent level metadata (first level delimiter ";", 2nd level delimiter "|")
+## Document (individual paper or patent) level metadata (first level delimiter ";", 2nd level delimiter "|")
 
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
@@ -25,7 +25,7 @@
 | AffiliationNames      | MAG name strings for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |   
 | AffiliationWikis      | Wikipedia links for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |  
 | AffiliationCountries  | Two-letter country codes (alpha-2) for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |   
-| CiteSet               | Documents that cite the self-citing papers referenced by focal documents (narrow definition of self-citation by select companies only) |
+| CiteSet               | Documents that cite the self-citing documents referenced by focal documents (narrow definition of self-citation by select companies only) |
 
 ## Paper/patent citation data contains all references between journal papers and patents (including two columns: Citing, Cited)
 
