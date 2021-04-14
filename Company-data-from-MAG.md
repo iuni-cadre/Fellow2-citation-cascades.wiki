@@ -24,24 +24,25 @@
 | AffiliationIds        | MAG unique IDs for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |  
 | AffiliationNames      | MAG name strings for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |   
 | AffiliationWikis      | Wikipedia links for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |  
-| AffiliationCountries  | Two-letter codes (alpha-2) for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |      
-## MAG affiliation table
-- /N/project/rcsc/raw_data/2020_02_03/MAGInstTable.csv
+| AffiliationCountries  | Two-letter country codes (alpha-2) for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |   
+| CiteSet               | Documents that cite the self-citing papers referenced by focal documents (narrow definition of self-citation by select companies) |
 
-affiliationID	displayName	normalizedName	wiki	paperTotal	citationTotal	Latitude	Longitude	GRIDid
+## Paper/patent citation data contains all references between journal papers and patents (including two columns: Citing, Cited)
 
-It contains additioanl information for MAG insititutions, with the following columns:
+## Company level index per year. pharmaIndicesCorrected.csv:
+
+|AffiliationId|Year|cKey|cLegalName|AffiliationName|AffiliationWiki|AffiliationCountry|RefCountTotal|Patent-Patent-Backward|Journal-Journal-Backward|Patent-Journal-Backward|SelfRefTotal|Patent-Patent-Backward-Self|Journal-Journal-Backward-Self|Patent-Journal-Backward-Self|SelfRefTotal2ndOrder|Patent-Patent-Forward-2ndOrder|Patent-Journal-Forward-2ndOrder|Journal-Journal-Forward-2ndOrder|SelfRefTotal2ndOrderSelf|Patent-Patent-Forward-2ndOrder-self|Patent-Journal-Forward-2ndOrder-self|Journal-Journal-Forward-2ndOrder-self|PaperCountTotal|
 
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
-| affiliationID         | MAG affiliationIDs, mapped to affiliationids of the CORD-MAG mapping table |
-| displayName 	        | MAG affiliation displayName |
-| normalizedName        | MAG affiliation normalizedName |
-| wiki                  | MAG affiliation wikipedia link |
-| paperTotal            | MAG affiliation paper count in all of MAG |
-| paperFamilyTotal      | MAG affiliation paperFamily count in all of MAG |
-| Iso3166Code           | MAG affiliation Iso3166Code |
-| citationTotal         | MAG affiliation citation count in all of MAG |
-| Latitude       	| MAG Latitude for recorresponding MAG affiliation |
+| AffiliationId       | MAG affiliationID of the company, |
+| Year                | Yearly breakdown |
+| cKey                | Mapped company id from input |
+| cLegalName          | Mapped company legal name from input  |
+| AffiliationName     | MAG affiliation name |  Wikipedia links for affiliations/companies
+| AffiliationWiki     | Wikipedia link of MAG affiliations |
+| AffiliationCountry  | Two-letter country codes (alpha-2) for affiliations/companies |
+| PaperCountTotal     | Unique paper count |
+| RefCountTotal       | MAG affiliation citation count in all of MAG |
 | Longitude       	| MAG Longitude for recorresponding MAG affiliation |
 | GRIDid         	| GRIDids for recorresponding MAG affiliation |
