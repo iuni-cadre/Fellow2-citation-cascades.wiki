@@ -31,8 +31,6 @@
 
 ## Company level index per year. pharmaIndicesCorrected.csv:
 
-|AffiliationId|Year|cKey|cLegalName|AffiliationName|AffiliationWiki|AffiliationCountry|PaperCountTotal|RefCountTotal|Patent-Patent-Backward|Journal-Journal-Backward|Patent-Journal-Backward|SelfRefTotal|Patent-Patent-Backward-Self|Journal-Journal-Backward-Self|Patent-Journal-Backward-Self|SelfRefTotal2ndOrder|Patent-Patent-Forward-2ndOrder|Patent-Journal-Forward-2ndOrder|Journal-Journal-Forward-2ndOrder|SelfRefTotal2ndOrderSelf|Patent-Patent-Forward-2ndOrder-self|Patent-Journal-Forward-2ndOrder-self|Journal-Journal-Forward-2ndOrder-self|PaperCountTotal|
-
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
 | AffiliationId       | MAG affiliationID of the company, |
