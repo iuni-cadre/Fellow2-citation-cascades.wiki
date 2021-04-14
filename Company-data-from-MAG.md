@@ -25,24 +25,37 @@
 | AffiliationNames      | MAG name strings for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |   
 | AffiliationWikis      | Wikipedia links for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |  
 | AffiliationCountries  | Two-letter country codes (alpha-2) for affiliations/companies, 2-level delimited list, first level ordered the same as AuthorIds |   
-| CiteSet               | Documents that cite the self-citing papers referenced by focal documents (narrow definition of self-citation by select companies) |
+| CiteSet               | Documents that cite the self-citing papers referenced by focal documents (narrow definition of self-citation by select companies only) |
 
 ## Paper/patent citation data contains all references between journal papers and patents (including two columns: Citing, Cited)
 
 ## Company level index per year. pharmaIndicesCorrected.csv:
 
-|AffiliationId|Year|cKey|cLegalName|AffiliationName|AffiliationWiki|AffiliationCountry|RefCountTotal|Patent-Patent-Backward|Journal-Journal-Backward|Patent-Journal-Backward|SelfRefTotal|Patent-Patent-Backward-Self|Journal-Journal-Backward-Self|Patent-Journal-Backward-Self|SelfRefTotal2ndOrder|Patent-Patent-Forward-2ndOrder|Patent-Journal-Forward-2ndOrder|Journal-Journal-Forward-2ndOrder|SelfRefTotal2ndOrderSelf|Patent-Patent-Forward-2ndOrder-self|Patent-Journal-Forward-2ndOrder-self|Journal-Journal-Forward-2ndOrder-self|PaperCountTotal|
+|AffiliationId|Year|cKey|cLegalName|AffiliationName|AffiliationWiki|AffiliationCountry|PaperCountTotal|RefCountTotal|Patent-Patent-Backward|Journal-Journal-Backward|Patent-Journal-Backward|SelfRefTotal|Patent-Patent-Backward-Self|Journal-Journal-Backward-Self|Patent-Journal-Backward-Self|SelfRefTotal2ndOrder|Patent-Patent-Forward-2ndOrder|Patent-Journal-Forward-2ndOrder|Journal-Journal-Forward-2ndOrder|SelfRefTotal2ndOrderSelf|Patent-Patent-Forward-2ndOrder-self|Patent-Journal-Forward-2ndOrder-self|Journal-Journal-Forward-2ndOrder-self|PaperCountTotal|
 
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
 | AffiliationId       | MAG affiliationID of the company, |
-| Year                | Yearly breakdown |
+| Year                | Year of the focal document |
 | cKey                | Mapped company id from input |
 | cLegalName          | Mapped company legal name from input  |
 | AffiliationName     | MAG affiliation name |  Wikipedia links for affiliations/companies
 | AffiliationWiki     | Wikipedia link of MAG affiliations |
 | AffiliationCountry  | Two-letter country codes (alpha-2) for affiliations/companies |
-| PaperCountTotal     | Unique paper count |
-| RefCountTotal       | MAG affiliation citation count in all of MAG |
-| Longitude       	| MAG Longitude for recorresponding MAG affiliation |
-| GRIDid         	| GRIDids for recorresponding MAG affiliation |
+| PaperCountTotal     | Focal document count |
+| RefCountTotal       | Total backward citations by focal documents |
+| Patent-Patent-Backward   | backward citations by focal patents to patents |
+| Journal-Journal-Backward | backward citations by focal papers to papers |
+| Patent-Journal-Backward  | backward citations by focal patent to papers (only journal-patent citations are excluded) |
+| SelfRefTotal        | Total backward self citations by focal documents (narrow definition of self-citation by select companies only) |
+| Patent-Patent-Backward-self   | backward self citations by focal patents to patents |
+| Journal-Journal-Backward-self | backward self citations by focal papers to papers |
+| Patent-Journal-Backward-self  | backward self citations by focal patent to papers (only journal-patent self citations are excluded) |
+| RefTotal2ndOrder    | Total 2nd order forward citations to self-cited focal documents (narrow definition of self-citation by select companies only) |
+| Patent-Patent-Forward-2ndOrder| 2nd order forward patent citations to self-cited focal patents |
+| Journal-Journal-Forward-2ndOrder | 2nd order forward paper citations to self-cited focal papers |
+| Patent-Journal-Forward-2ndOrder | 2nd order forward patent citations to self-cited focal patents (only journal-patent citations are excluded) |
+| RefTotal2ndOrderSelf| Total 2nd order forward self citations to self-cited focal documents (narrow definition of self-citation by select companies only) |
+| Patent-Patent-Forward-2ndOrder-self | 2nd order forward self patent citations to self-cited focal patents |
+| Journal-Journal-Forward-2ndOrder-self | 2nd order forward self paper citations to self-cited focal papers |
+| Patent-Journal-Forward-2ndOrder-self | 2nd order forward self patent citations to self-cited focal patents (only journal-patent citations are excluded) |
