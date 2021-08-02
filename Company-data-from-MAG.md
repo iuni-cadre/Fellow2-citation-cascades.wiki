@@ -65,5 +65,7 @@
 | Journal-Journal-Journal-Forward-2ndOrder-self | 2nd order forward self paper citations to self-cited papers by the focal paper|
 | Patent-Patent-Patent-Forward-2ndOrder | 2nd order forward self patent citations to self-cited patents by the focal patent|
 | Journal-Journal-Journal-Forward-2ndOrder | 2nd order forward self paper citations to self-cited papers by the focal paper|  
+|-------------------------------------------------------------------------------------------------------------------------------------------|
+|----------------------	
 Note: 
 Please give the narrow definition of self-citation here:
