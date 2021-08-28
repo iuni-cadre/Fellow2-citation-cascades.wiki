@@ -40,31 +40,33 @@
 | AffiliationName     | MAG affiliation name |  Wikipedia links for affiliations/companies
 | AffiliationWiki     | Wikipedia link of MAG affiliations |
 | AffiliationCountry  | Two-letter country codes (alpha-2) for affiliations/companies |
-| PaperCountTotal     | Focal document count |
+| PJTotal     | Focal document count |
+| PTotal       | Focal patent count |
+| JTotal       | Focal paper count |
 | RefCountTotal       | Total backward citations by focal documents |
-| Patent-Patent-Backward   | backward citations by focal patents to patents |
-| Journal-Journal-Backward | backward citations by focal papers to papers |
-| Patent-Journal-Backward  | backward citations by focal patent to papers |
-| Journal-Patent-Backward  | backward citations by focal papers to patents|
+| PPBackward   | backward citations by focal patents to patents |
+| JJBackward | backward citations by focal papers to papers |
+| PJBackward  | backward citations by focal patent to papers |
+| JPBackward  | backward citations by focal papers to patents|
 | SelfRefTotal        | Total backward self citations by focal documents (narrow definition of self-citation by select companies only) |
-| Patent-Patent-Backward-self   | backward self citations by focal patents to patents |
-| Journal-Journal-Backward-self | backward self citations by focal papers to papers |
-| Patent-Journal-Backward-self  | backward self citations by focal patents to papers |
-| Journal-Patent-Backward-self  | backward self citations by focal papers to patents |
-| RefTotal2ndOrder    | Total 2nd order forward citations to self-cited focal documents (narrow definition of self-citation by select companies only) |
-| Patent-Patent-Forward-2ndOrder | 2nd order forward (patent & paper) citations to self-cited patents by the focal patents|
-| Journal-Journal-Forward-2ndOrder | 2nd order forward (patent & paper) citations to self-cited papers by the focal papers|
-| Patent-Journal-Forward-2ndOrder | 2nd order forward (patent & paper) citations to self-cited papers by the focal patents|
-| Journal-Patent-Forward-2ndOrder | 2nd order forward (patent & paper) citations to self-cited patents by the focal papers|
-| RefTotal2ndOrderSelf| Total 2nd order forward self (patent & paper) citations to self-cited documents by the focal documents (narrow definition of self-citation by select companies only) |
-| Patent-Patent-Forward-2ndOrder-self | 2nd order forward self (patent & paper) citations to self-cited patents by the focal patent|
-| Journal-Journal-Forward-2ndOrder-self | 2nd order forward self (patent & paper) citations to self-cited papers by the focal papers|
-| Patent-Journal-Forward-2ndOrder-self | 2nd order forward self (patent & paper) citations to self-cited papers by the focal patent|
-| Journal-Patent-Forward-2ndOrder-self | 2nd order forward self (patent & paper) citations to self-cited Patent by the focal papers|
-| Patent-Patent-Patent-Forward-2ndOrder-self | 2nd order forward self patent citations to self-cited patents by the focal patent|
-| Journal-Journal-Journal-Forward-2ndOrder-self | 2nd order forward self paper citations to self-cited papers by the focal paper|
-| Patent-Patent-Patent-Forward-2ndOrder | 2nd order forward patent citations to self-cited patents by the focal patent|
-| Journal-Journal-Journal-Forward-2ndOrder | 2nd order forward paper citations to self-cited papers by the focal paper|  
+| PPBackwardSelf   | backward self citations by focal patents to patents |
+| JJBackwardSelf | backward self citations by focal papers to papers |
+| PJBackwardSelf  | backward self citations by focal patents to papers |
+| JPBackwardSelf  | backward self citations by focal papers to patents |
+| SelfRefTotal2ndOrd    | Total 2nd order forward citations to self-cited focal documents (narrow definition of self-citation by select companies only) |
+| PPForward2ndOrd | 2nd order forward (patent & paper) citations to self-cited patents by the focal patents|
+| JJForward2ndOrd | 2nd order forward (patent & paper) citations to self-cited papers by the focal papers|
+| PJForward2ndOrd | 2nd order forward (patent & paper) citations to self-cited papers by the focal patents|
+| JPForward2ndOrd | 2nd order forward (patent & paper) citations to self-cited patents by the focal papers|
+| SelfRefTotal2ndOrdSelf| Total 2nd order forward self (patent & paper) citations to self-cited documents by the focal documents (narrow definition of self-citation by select companies only) |
+| PPForward2ndOrdSelf | 2nd order forward self (patent & paper) citations to self-cited patents by the focal patent|
+| JJForward2ndOrdSelf | 2nd order forward self (patent & paper) citations to self-cited papers by the focal papers|
+| PJForward2ndOrdSelf | 2nd order forward self (patent & paper) citations to self-cited papers by the focal patent|
+| JPForward2ndOrdSelf | 2nd order forward self (patent & paper) citations to self-cited Patent by the focal papers|
+| PPPForward2ndOrdSelf | 2nd order forward self patent citations to self-cited patents by the focal patent|
+| JJJForward2ndOrdSelf | 2nd order forward self paper citations to self-cited papers by the focal paper|
+| PPPForward2ndOrd | 2nd order forward patent citations to self-cited patents by the focal patent|
+| JJJForward2ndOrd | 2nd order forward paper citations to self-cited papers by the focal paper|  
 
 Note: 
 Please give the narrow definition of self-citation here:
