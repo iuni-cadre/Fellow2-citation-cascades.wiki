@@ -69,4 +69,5 @@
 | JJJForward2ndOrd | 2nd order forward paper citations to self-cited papers by the focal paper|  
 
 Note: 
-Please give the narrow definition of self-citation here:
+1. P = Patent, J =  Journal paper
+2. Please give the narrow definition of self-citation here:
