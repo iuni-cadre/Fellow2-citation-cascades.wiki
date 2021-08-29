@@ -70,4 +70,5 @@
 
 Note: 
 1. P = Patent, J =  Journal paper
-2. Please give the narrow definition of self-citation here:
+2. Narrow definition of self-citation: the document is considered self-cited if both the citing document and cited document contain the focal company, rather than one of the co-authoring institutions.
+
